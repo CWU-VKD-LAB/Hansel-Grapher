@@ -6,6 +6,7 @@ import com.jogamp.opengl.GLAutoDrawable;
 import io.github.ryan_glgr.hansel_grapher.functionallogic.Interview.Interview;
 import io.github.ryan_glgr.hansel_grapher.functionallogic.Node;
 import io.github.ryan_glgr.hansel_grapher.functionallogic.lowunits.LowUnit;
+import io.github.ryan_glgr.hansel_grapher.functionallogic.lowunits.LowUnitsFactory;
 import io.github.ryan_glgr.hansel_grapher.visualizations.gui.GLHelper;
 import io.github.ryan_glgr.hansel_grapher.visualizations.gui.GUIHelper;
 import io.github.ryan_glgr.hansel_grapher.visualizations.gui.LabelPainter;
@@ -325,22 +326,15 @@ public class ExpansionRenderer extends PanZoomRenderer {
     @Override
     public void mouseClicked(final MouseEvent e) {
         final NodeHit hit = findNodeAt(e.getX(), e.getY());
-
         if (hit == null) return;
 
-        final NodeExplorer.NodeExplorerResult choice = NodeExplorer.createNodeExplorerWindowAndGetResult();
+        final NodeExplorer.NodeExplorerResult choice = NodeExplorer.createNodeExplorerWindowAndGetResult(hit.node(), interview.numClasses);
         switch (choice) {
             case NodeExplorer.NodeExplorerResult.SEE_EXPANSIONS -> {
                 parentWindow.handleVisualizationChange(EXPANSION_VIEW, hit.node());
             }
-
-            // TODO: these two cases need to spawn a little box which asks for the class. then invoke some Node.permeate style method.
-            case ADJUST_WITHOUT_EXPANSION -> {
-//                hit.node().permeateClassification()
-                parentWindow.handleVisualizationChange(HANSEL_CHAIN_VIEW, null);
-            }
-            case ADJUST_WITH_EXPANSION -> {
-//                hit.node()
+            case INCREASE_CLASSIFICATION, DECREASE_CLASSIFICATION -> {
+                this.interview.lowUnitsByClass = LowUnitsFactory.findPrunedLowUnits(this.interview.hanselChains);
                 parentWindow.handleVisualizationChange(HANSEL_CHAIN_VIEW, null);
             }
             // do nothing, they just closed the thing.

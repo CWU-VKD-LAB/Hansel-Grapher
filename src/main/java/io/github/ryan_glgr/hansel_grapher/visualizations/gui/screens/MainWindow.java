@@ -126,12 +126,9 @@ public class MainWindow {
 //        final CompletableFuture<Interview> interviewFuture = functionWindow.createFunctionAndReturnInterviewObject("Create Interview");
 
 //        final CompletableFuture<Interview> interviewFuture = CompletableFuture.completedFuture(InterviewCreationTestCases.createBasicInterview(InterviewMode.BEST_MINIMUM_CONFIRMED));
-//        final CompletableFuture<Interview> interviewFuture = CompletableFuture.completedFuture(InterviewCreationTestCases.createBreastCancerInterviewInPython(MLModel.MONOTONE_NEURAL_NETWORK));
-        final CompletableFuture<Interview> interviewFuture = CompletableFuture.completedFuture(InterviewCreationTestCases.createHeartFailureInterviewFromMOEKAUnits(InterviewMode.BEST_MINIMUM_CONFIRMED));
+        final CompletableFuture<Interview> interviewFuture = CompletableFuture.completedFuture(InterviewCreationTestCases.createBasicInterview(InterviewMode.BEST_MINIMUM_CONFIRMED));
+//        final CompletableFuture<Interview> interviewFuture = CompletableFuture.completedFuture(InterviewCreationTestCases.createHeartFailureInterviewFromMOEKAUnits(InterviewMode.BEST_MINIMUM_CONFIRMED));
 //        final CompletableFuture<Interview> interviewFuture = CompletableFuture.completedFuture(InterviewCreationTestCases.createAndRunNormalizedDataset("breast-cancer-wisconsin-diagnostic.csv"));
-//        final CompletableFuture<Interview> interviewFuture = CompletableFuture.completedFuture(InterviewCreationTestCases.createAndRunNormalizedDataset("breast-cancer-wisconsin-diagnostic.csv"));
-
-
 
         interviewFuture.thenAccept(createdInterview -> {
             SwingUtilities.invokeLater(() -> {
@@ -212,14 +209,11 @@ public class MainWindow {
             default -> new BlankRenderer();
         };
 
-        if (next != currentListener) {
-            if (currentListener != null) {
-                glPanel.disposeGLEventListener(currentListener, true); // disposes AND removes
-            }
-            glPanel.addGLEventListener(next);
-            this.currentListener = next;
+        if (currentListener != null) {
+            glPanel.disposeGLEventListener(currentListener, true); // disposes AND removes
         }
+        glPanel.addGLEventListener(next);
+        this.currentListener = next;
         glPanel.repaint();
     }
-
 }

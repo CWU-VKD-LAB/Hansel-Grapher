@@ -20,7 +20,7 @@ public class HanselChainLayout {
 
     // --- Layout constants, shared by every consumer of this layout ---
     public static final float NODE_WIDTH = 20.0f;
-    public static final float NODE_HEIGHT = 36.0f;
+    public static final float NODE_HEIGHT = 28.0f;
     public static final float SIDE_SPACING = NODE_WIDTH / 10f;
     public static final float VERTICAL_SPACING = NODE_HEIGHT / 6f;
     public static final float MARGIN = SIDE_SPACING + VERTICAL_SPACING;

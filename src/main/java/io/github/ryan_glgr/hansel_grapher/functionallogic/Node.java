@@ -358,6 +358,65 @@ public class Node {
         return finalStats;
     }
 
+    // Rank used for monotonicity comparisons: IMPOSSIBLE is above every real class.
+    private static int rank(final int classification) {
+        return classification == IMPOSSIBLE_CLASSIFICATION ? Integer.MAX_VALUE : classification;
+    }
+
+    // Manually assigns a class to this node and forces every comparable node that would now
+    // violate monotonicity to follow it. A higher rank pushes upward, a lower rank pushes downward.
+    // IMPOSSIBLE counts as the highest rank. Returns the other nodes whose classification changed.
+    public void permeateForcefully(final int newClassification) {
+
+        final int oldRank = rank(this.classification);
+        final int newRank = rank(newClassification);
+
+        // Lock in this node's value. All nodes are confirmed, so floor and ceiling are the same.
+        this.classification = newClassification;
+        this.maxPossibleValue = newClassification;
+        this.classificationConfirmed = true;
+
+        if (newRank == oldRank) return;
+
+        // Raising only ever affects nodes above; lowering only ever affects nodes below.
+        forcePropagate(newClassification, newRank > oldRank);
+    }
+
+    // Walks outward from this node and forces violating nodes to `value`.
+// upward = true: raise anything above whose rank is below `value`'s rank.
+// upward = false: lower anything below whose rank is above `value`'s rank.
+    private void forcePropagate(final int value, final boolean upward) {
+        final int valueRank = rank(value);
+
+        final Set<Node> visited = Collections.newSetFromMap(new IdentityHashMap<>());
+        final Deque<Node> frontier = new ArrayDeque<>();
+
+        visited.add(this);
+        frontier.add(this);
+
+        while (!frontier.isEmpty()) {
+            final Node current = frontier.poll();
+            final Node[] neighbors = upward ? current.upExpansions : current.downExpansions;
+
+            for (final Node neighbor : neighbors) {
+                if (neighbor == null || !visited.add(neighbor)) continue;
+
+                final int neighborRank = rank(neighbor.classification);
+
+                final boolean violates = upward
+                        ? neighborRank < valueRank
+                        : neighborRank > valueRank;
+
+                // Already consistent: by monotonicity everything beyond it is too, so stop here.
+                if (!violates) continue;
+
+                neighbor.classification = value;
+                neighbor.maxPossibleValue = value;
+                frontier.add(neighbor);
+            }
+        }
+    }
+
     private void removeConfirmedNodesFromReachableSet(final RoaringBitmap nodesThatGotConfirmed) {
         this.reachableNodesBelow.andNot(nodesThatGotConfirmed);
         this.reachableNodesAbove.andNot(nodesThatGotConfirmed);

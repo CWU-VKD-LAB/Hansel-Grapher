@@ -7,6 +7,7 @@ import io.github.ryan_glgr.hansel_grapher.functionallogic.Interview.Interview;
 import io.github.ryan_glgr.hansel_grapher.functionallogic.Interview.LiveInterviewVisualizer;
 import io.github.ryan_glgr.hansel_grapher.functionallogic.Node;
 import io.github.ryan_glgr.hansel_grapher.functionallogic.lowunits.LowUnit;
+import io.github.ryan_glgr.hansel_grapher.functionallogic.lowunits.LowUnitsFactory;
 import io.github.ryan_glgr.hansel_grapher.visualizations.gui.GLHelper;
 import io.github.ryan_glgr.hansel_grapher.visualizations.gui.LabelPainter;
 import io.github.ryan_glgr.hansel_grapher.visualizations.gui.renderers.PanZoomRenderer;
@@ -37,6 +38,7 @@ public class HanselChainRenderer extends PanZoomRenderer implements LiveIntervie
 
     private final int numClasses;
     private final HanselChainLayout layout;
+    private final Interview interview;
 
     // Desired hover state, potentially updated by the AWT event thread.
     private volatile NodeHit hoveredHit;
@@ -49,7 +51,7 @@ public class HanselChainRenderer extends PanZoomRenderer implements LiveIntervie
     public HanselChainRenderer(final Interview interview, final int classificationColorShuffleCounter, final MainWindow parentWindow) {
 
         super(classificationColorShuffleCounter);
-
+        this.interview = interview;
         this.numClasses = interview.numClasses;
         this.layout = new HanselChainLayout(interview.hanselChains, interview.lowUnitsByClass, interview.attributeNames);
         this.parentWindow = parentWindow;
@@ -267,20 +269,14 @@ public class HanselChainRenderer extends PanZoomRenderer implements LiveIntervie
 
         if (hit == null) return;
 
-        final NodeExplorer.NodeExplorerResult choice = NodeExplorer.createNodeExplorerWindowAndGetResult();
+        final NodeExplorer.NodeExplorerResult choice = NodeExplorer.createNodeExplorerWindowAndGetResult(hit.node(), this.numClasses);
 
         switch (choice) {
-            case NodeExplorer.NodeExplorerResult.SEE_EXPANSIONS -> {
+            case SEE_EXPANSIONS -> {
                 parentWindow.handleVisualizationChange(EXPANSION_VIEW, hit.node());
             }
-
-            // TODO: these two cases need to spawn a little box which asks for the class. then invoke some Node.permeate style method.
-            case ADJUST_WITHOUT_EXPANSION -> {
-//                hit.node().permeateClassification()
-                parentWindow.handleVisualizationChange(HANSEL_CHAIN_VIEW, null);
-            }
-            case ADJUST_WITH_EXPANSION -> {
-//                hit.node()
+            case DECREASE_CLASSIFICATION, INCREASE_CLASSIFICATION -> {
+                this.interview.lowUnitsByClass = LowUnitsFactory.findPrunedLowUnits(this.interview.hanselChains);
                 parentWindow.handleVisualizationChange(HANSEL_CHAIN_VIEW, null);
             }
             // do nothing, they just closed the thing.

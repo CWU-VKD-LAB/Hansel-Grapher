@@ -1,6 +1,5 @@
 package io.github.ryan_glgr.hansel_grapher.visualizations.gui.screens;
 
-import io.github.ryan_glgr.hansel_grapher.functionallogic.Interview.Interview;
 import io.github.ryan_glgr.hansel_grapher.functionallogic.Node;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -11,6 +10,7 @@ import java.awt.*;
 /**
  * A popup window that appears when a node is clicked.
  * Contains one button per {@link NodeExplorerResult}; the pressed button's result is returned.
+ * The two adjust buttons change the node's class by 1 themselves before the window closes.
  */
 public class NodeExplorer {
 
@@ -18,25 +18,27 @@ public class NodeExplorer {
     @Getter
     public enum NodeExplorerResult {
         SEE_EXPANSIONS("See Node Expansions"),
-        ADJUST_WITH_EXPANSION("Adjust and Expand New Classification"),
-        ADJUST_WITHOUT_EXPANSION("Adjust without Expanding New Classification"),
+        INCREASE_CLASSIFICATION("Increase Classification"),
+        DECREASE_CLASSIFICATION("Decrease Classification"),
         ;
 
         private final String buttonTitle;
     }
 
     private final JDialog dialog;
+    private final Node node;
 
     // Null until a button is pressed; stays null if the window is simply closed.
     private NodeExplorerResult result;
 
-    public static NodeExplorerResult createNodeExplorerWindowAndGetResult() {
-        final NodeExplorer explorer = new NodeExplorer();
+    public static NodeExplorerResult createNodeExplorerWindowAndGetResult(final Node node, final int numClasses) {
+        final NodeExplorer explorer = new NodeExplorer(node, numClasses);
         explorer.show(); // modal: returns once the dialog is disposed
         return explorer.result;
     }
 
-    private NodeExplorer() {
+    private NodeExplorer(final Node node, final int numClasses) {
+        this.node = node;
 
         dialog = new JDialog(null, "Node Explorer", Dialog.ModalityType.APPLICATION_MODAL);
         dialog.setDefaultCloseOperation(WindowConstants.DISPOSE_ON_CLOSE);
@@ -45,6 +47,13 @@ public class NodeExplorer {
         panel.setBorder(BorderFactory.createEmptyBorder(12, 12, 12, 12));
 
         for (final NodeExplorerResult option : NodeExplorerResult.values()) {
+            // Leave out an adjust button if it would push the class outside [0, numClasses).
+            final int increased = node.classification + 1;
+            final int decreased = node.classification - 1;
+
+            if (option == NodeExplorerResult.INCREASE_CLASSIFICATION && increased >= numClasses) continue;
+            if (option == NodeExplorerResult.DECREASE_CLASSIFICATION && decreased < 0) continue;
+
             final JButton button = new JButton(option.getButtonTitle());
             button.addActionListener(e -> choose(option));
             panel.add(button);
@@ -53,11 +62,16 @@ public class NodeExplorer {
         dialog.setContentPane(panel);
         dialog.pack();
         dialog.setResizable(false);
-        dialog.toFront();
         positionOverMouse();
     }
 
     private void choose(final NodeExplorerResult chosen) {
+        switch (chosen) {
+            case INCREASE_CLASSIFICATION -> node.permeateForcefully(node.classification + 1);
+            case DECREASE_CLASSIFICATION -> node.permeateForcefully(node.classification - 1);
+            case SEE_EXPANSIONS -> { }
+        }
+
         this.result = chosen;
         closeWindow();
     }
@@ -93,5 +107,4 @@ public class NodeExplorer {
 
         dialog.setLocation(x, y);
     }
-
 }
