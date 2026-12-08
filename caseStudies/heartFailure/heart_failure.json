@@ -1,0 +1,1616 @@
+{
+  "inclusiveRuleset": [
+    {
+      "attributeIndex": 11,
+      "attributeValue": 2,
+      "inclusiveRuleset": [
+        {
+          "attributeIndex": 0,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 2,
+              "attributeValue": 3
+            }
+          ]
+        },
+        {
+          "attributeIndex": 0,
+          "attributeValue": 2
+        }
+      ]
+    },
+    {
+      "attributeIndex": 8,
+      "attributeValue": 1,
+      "inclusiveRuleset": [
+        {
+          "attributeIndex": 11,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 3
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 2
+            }
+          ]
+        },
+        {
+          "attributeIndex": 11,
+          "attributeValue": 2,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 2,
+              "attributeValue": 1
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attributeIndex": 7,
+      "attributeValue": 1,
+      "inclusiveRuleset": [
+        {
+          "attributeIndex": 11,
+          "attributeValue": 2
+        },
+        {
+          "attributeIndex": 0,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 2,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 0,
+          "attributeValue": 2,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 11,
+              "attributeValue": 1
+            },
+            {
+              "attributeIndex": 2,
+              "attributeValue": 3
+            }
+          ]
+        },
+        {
+          "attributeIndex": 8,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 2,
+              "attributeValue": 3
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 1
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 2
+            },
+            {
+              "attributeIndex": 11,
+              "attributeValue": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attributeIndex": 4,
+      "attributeValue": 1,
+      "inclusiveRuleset": [
+        {
+          "attributeIndex": 11,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 0,
+              "attributeValue": 2,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 11,
+          "attributeValue": 2,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 2,
+              "attributeValue": 3
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1
+            }
+          ]
+        },
+        {
+          "attributeIndex": 8,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 11,
+              "attributeValue": 2
+            },
+            {
+              "attributeIndex": 2,
+              "attributeValue": 3,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 1
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 1
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 2,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 7,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 3
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 2,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 1
+                }
+              ]
+            },
+            {
+              "attributeIndex": 11,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 1
+                },
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 1
+                }
+              ]
+            },
+            {
+              "attributeIndex": 8,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 1
+                },
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attributeIndex": 9,
+      "attributeValue": 1,
+      "inclusiveRuleset": [
+        {
+          "attributeIndex": 8,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 11,
+              "attributeValue": 2
+            }
+          ]
+        },
+        {
+          "attributeIndex": 0,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 2,
+              "attributeValue": 2,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 2
+                },
+                {
+                  "attributeIndex": 8,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 7,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 0,
+              "attributeValue": 2,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2
+                }
+              ]
+            },
+            {
+              "attributeIndex": 11,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 3
+                },
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 1
+                }
+              ]
+            },
+            {
+              "attributeIndex": 8,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 4,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 2,
+              "attributeValue": 2,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 2
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 2,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 8,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 3
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 1
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 7,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 1
+                },
+                {
+                  "attributeIndex": 8,
+                  "attributeValue": 1
+                },
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 2
+                },
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 0,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attributeIndex": 5,
+      "attributeValue": 1,
+      "inclusiveRuleset": [
+        {
+          "attributeIndex": 2,
+          "attributeValue": 2,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 4,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 2
+                },
+                {
+                  "attributeIndex": 8,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 2
+                },
+                {
+                  "attributeIndex": 8,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 9,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 2,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 4,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 2
+                    },
+                    {
+                      "attributeIndex": 8,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 8,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 2,
+              "attributeValue": 3,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 2
+                },
+                {
+                  "attributeIndex": 8,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 1
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 1
+                    },
+                    {
+                      "attributeIndex": 8,
+                      "attributeValue": 1
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 4,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 0,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 7,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 4,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 2,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 4,
+                  "attributeValue": 1
+                },
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2
+                }
+              ]
+            },
+            {
+              "attributeIndex": 11,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 3
+                }
+              ]
+            },
+            {
+              "attributeIndex": 9,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 8,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 9,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attributeIndex": 1,
+      "attributeValue": 1,
+      "inclusiveRuleset": [
+        {
+          "attributeIndex": 2,
+          "attributeValue": 2,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 7,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 8,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 9,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 11,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 7,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 9,
+                      "attributeValue": 1
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 3
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 8,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 9,
+                          "attributeValue": 1
+                        }
+                      ]
+                    },
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 4,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 2,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 9,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 2
+                    },
+                    {
+                      "attributeIndex": 8,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 2,
+              "attributeValue": 2,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 8,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 3,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 9,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 7,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 2
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 5,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 8,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 2
+                }
+              ]
+            },
+            {
+              "attributeIndex": 2,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 9,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 0,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 2
+                        },
+                        {
+                          "attributeIndex": 4,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 7,
+                              "attributeValue": 1
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "attributeIndex": 0,
+                      "attributeValue": 2,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 7,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attributeIndex": 3,
+      "attributeValue": 1,
+      "inclusiveRuleset": [
+        {
+          "attributeIndex": 0,
+          "attributeValue": 2,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 1,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 7,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 9,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 8,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 7,
+                      "attributeValue": 1
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 1,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 2
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 4,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 1,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 7,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 9,
+                              "attributeValue": 1
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 5,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 9,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 4,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 8,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 0,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 2
+                        },
+                        {
+                          "attributeIndex": 4,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 7,
+                              "attributeValue": 1
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "attributeIndex": 0,
+                      "attributeValue": 2,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 7,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 1,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 7,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 8,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 2,
+                          "attributeValue": 2
+                        },
+                        {
+                          "attributeIndex": 0,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 4,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 7,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1
+                        },
+                        {
+                          "attributeIndex": 8,
+                          "attributeValue": 1
+                        }
+                      ]
+                    },
+                    {
+                      "attributeIndex": 0,
+                      "attributeValue": 2,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 2,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 11,
+                              "attributeValue": 1
+                            },
+                            {
+                              "attributeIndex": 8,
+                              "attributeValue": 1
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 9,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 7,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 8,
+                              "attributeValue": 1
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "attributeIndex": 0,
+                      "attributeValue": 2,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 4,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 11,
+                              "attributeValue": 1
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attributeIndex": 10,
+      "attributeValue": 1,
+      "inclusiveRuleset": [
+        {
+          "attributeIndex": 3,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 2,
+              "attributeValue": 2,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 4,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 2
+                    },
+                    {
+                      "attributeIndex": 8,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 2,
+              "attributeValue": 3,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 7,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 11,
+                      "attributeValue": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 1,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 4,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 7,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 8,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 8,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 5,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 1,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 7,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 11,
+                              "attributeValue": 1
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "attributeIndex": 9,
+          "attributeValue": 1,
+          "inclusiveRuleset": [
+            {
+              "attributeIndex": 0,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 4,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 5,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 7,
+                              "attributeValue": 1
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 3,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 0,
+              "attributeValue": 2,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 5,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 7,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 3,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 5,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 7,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 11,
+                              "attributeValue": 1
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "attributeIndex": 4,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 7,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 3,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 8,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 0,
+                  "attributeValue": 2,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 4,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 5,
+                          "attributeValue": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 2,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 3,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 11,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 4,
+                              "attributeValue": 1
+                            },
+                            {
+                              "attributeIndex": 0,
+                              "attributeValue": 1
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "attributeIndex": 1,
+              "attributeValue": 1,
+              "inclusiveRuleset": [
+                {
+                  "attributeIndex": 4,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 2,
+                      "attributeValue": 3,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 7,
+                          "attributeValue": 1
+                        }
+                      ]
+                    },
+                    {
+                      "attributeIndex": 0,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 2,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 7,
+                              "attributeValue": 1
+                            }
+                          ]
+                        },
+                        {
+                          "attributeIndex": 2,
+                          "attributeValue": 2,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 5,
+                              "attributeValue": 1,
+                              "inclusiveRuleset": [
+                                {
+                                  "attributeIndex": 8,
+                                  "attributeValue": 1
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 3,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 5,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 0,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 2,
+                              "attributeValue": 3,
+                              "inclusiveRuleset": [
+                                {
+                                  "attributeIndex": 7,
+                                  "attributeValue": 1
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "attributeIndex": 0,
+                          "attributeValue": 2,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 2,
+                              "attributeValue": 2,
+                              "inclusiveRuleset": [
+                                {
+                                  "attributeIndex": 8,
+                                  "attributeValue": 1
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributeIndex": 11,
+                  "attributeValue": 1,
+                  "inclusiveRuleset": [
+                    {
+                      "attributeIndex": 0,
+                      "attributeValue": 1,
+                      "inclusiveRuleset": [
+                        {
+                          "attributeIndex": 3,
+                          "attributeValue": 1,
+                          "inclusiveRuleset": [
+                            {
+                              "attributeIndex": 5,
+                              "attributeValue": 1,
+                              "inclusiveRuleset": [
+                                {
+                                  "attributeIndex": 8,
+                                  "attributeValue": 1
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
