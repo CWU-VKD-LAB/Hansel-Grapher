@@ -11,6 +11,7 @@ out/
 build/
 .gitignore
 *.xml
+*.iml
 
 debug
 *.class*

@@ -1,14 +1,6 @@
 ## PROJECT GOALS ##
 The goal of this project is very simple. It serves as a simplistic, understandable, much faster port of the CWU-VKD-LAB MOEKA project. We continue on this task of creating hansel chains and reducing the number of questions asked to an expert by using the properties of monotonicity. We explore new question ordering techniques, and new ways of reducing our final Disjunctive Normal Form function to reduce complexity to an SME.
 
-## TASKS ## 
-- Find a way to apply our problem where "asking a question" is a big heavy operation/and or when asking what we are modeling is a very hard domain, where it makes sense to need to classify all possible Nodes, not just find a min/max.
-- implement even better clause reduction technique(s) than the greedy search.
-- Implement "expert adjustments" post interview. This allows us to interactively adjust the model. To do this, we will need a method somewhat like the permeateClassification method. This will start at chosen node N, manually assign it the classification given, and:
-  - If node N was adjusted to a LOWER classification, we should then traverse to all nodes underneath N, and update their classification to be that of node N (or leave as is, if they were already at or below this classification).
-  - If node N was adjusted to a higher classification, we should traverse to all nodes ABOVE N, and update their classifications to this classification given for N, of course leaving as is if they were already at or above this classification.
-  - Node N can be DELETED if deemed "infeasible". If Node N is infeasible because it is physically impossible - either it is too high, or too low, it should permeate that deletion to all such nodes which are above/below that node. this is POWERFUL! So should be handled carefully. Perhaps we don't actually delete the nodes, but rather mark them as some class INT_MIN or something, and color them grey in visualization. (This done more for code sanity than for mathemtical purposes).
-
 ## REQUIREMENTS ##
 - **Java 21** - This project requires Java 21 or higher
 - **Maven** - Modern maven for building and running
@@ -81,11 +73,7 @@ brew install graphviz
 - If an attribute behaves BACKWARDS, meaning that the value increasing is a bad thing, you will need to invert the meaning and values. For example if a 0 is the best, 10 being the worst, you would need to replace the values with 10 - <attribute value> for that attribute. This is so that we are always having attributes with values higher, lead to an increasing score.
 
 ## TODO:
-- allow SME to directly edit low units in viz. - needs click detection, then a menu.
-    This menu should allow the user to permeate a new classification.
-
 - allow viz to load before or during interview (refactor to make use of interactive viz)
 - add specification of "impossible attribute combinations to interactive interview setup"
-- make viz less stupid looking. update fonts to be centered, fix colors on exclusive units, ensure attribute/class names can be passed in. Make Exclusive low units a full border? Fix spacing of color/font edges.
 - allow LLM to explore datasets (create the prompt) and have it suggest which attributes are dependent on one another to be grouped
 - Update WBC with findings of monotonicity violations? 
